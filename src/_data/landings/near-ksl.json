@@ -1,7 +1,7 @@
 {
   "_comment": "English-only landing page. No Malay version exists, so hreflang only lists English (plus x-default pointing to this page).",
   "key": "near-ksl",
-  "status": "placeholder",
+  "status": "draft",
   "langs": [
     "en"
   ],
@@ -13,27 +13,45 @@
   },
   "routing": "near-ksl",
   "en": {
-    "title": "Car workshops near KSL (DRAFT) | {{ brand }}",
-    "description": "DRAFT – content pending: meta description for Car workshops near KSL.",
-    "h1": "Car workshops near KSL – DRAFT",
-    "intro": "DRAFT – content pending: opening paragraph for Car workshops near KSL.",
+    "title": "JB Car Workshop Near KSL City Mall, Johor Bahru | {{ brand }}",
+    "description": "Driving from Singapore and looking for a car workshop near KSL in JB? Read where KSL City Mall is, how to get there, and what to ask a workshop first.",
+    "h1": "Car Workshops Near KSL City Mall in Johor Bahru: A Guide for Singapore Drivers",
+    "intro": "**DRAFT for review: this page is not approved yet and is hidden from Google.**\n\n**Short answer:** If you're driving from Singapore and searching for a car workshop near KSL, plan ahead: check the workshop's opening hours and ask for a price before any work starts. {{ brand }} is an independent guide, not a workshop.",
     "blocks": [
       {
         "id": "getting-there",
-        "heading": "DRAFT – Getting there",
-        "body": "DRAFT – content pending."
+        "heading": "Getting to KSL City Mall from Singapore",
+        "body": "KSL City is a shopping mall in Taman Abad, Johor Bahru. It opened on 12 December 2010 and has 2,800 car park spaces. The mall's car park entrances and exits are on Jalan Seladang and Jalan Rusa.\n\n- **The Causeway.** The Johor–Singapore Causeway links Woodlands in Singapore to Johor Bahru. On the Malaysian side, road traffic goes through the Sultan Iskandar Building, the customs and immigration complex.\n- **Allow for the border.** The Causeway is one of the busiest border crossings in the world. Queues can change how long your trip takes, so leave extra time if you plan a workshop visit."
       },
       {
         "id": "what-to-expect",
-        "heading": "DRAFT – What to expect",
-        "body": "DRAFT – content pending."
+        "heading": "Before you leave your car at a JB workshop",
+        "body": "- **Check opening hours first.** Ask whether the workshop can look at your car that day, and what the job includes.\n- **Ask for a quote.** The workshop sets its own prices. Ask for the price before any work starts.\n- **Towing.** If your car can't be driven, ask for the full towing price before the tow starts, and agree on which workshop your car goes to.\n- **Keep your papers.** Keep any receipt or job sheet the workshop gives you."
+      },
+      {
+        "id": "where-to-look",
+        "heading": "More guides on this site",
+        "body": "See our JB-wide guides to [tyres](/en/tyres/), [car batteries](/en/car-battery/), [car servicing](/en/car-servicing/), [body and paint](/en/car-body-paint/) and [car towing](/en/car-towing/)."
       }
     ],
     "faqs": [
       {
-        "q": "DRAFT – question 1 (Car workshops near KSL)",
-        "a": "DRAFT – content pending."
+        "q": "Is {{ brand }} a workshop near KSL?",
+        "a": "No. {{ brand }} is an independent guide to car workshops in Johor Bahru. We don't repair cars."
+      },
+      {
+        "q": "Where is KSL City Mall?",
+        "a": "KSL City is at 33, Jalan Seladang, Taman Abad, Johor Bahru. Its car park entrances and exits are on Jalan Seladang and Jalan Rusa."
+      },
+      {
+        "q": "How do I get to JB from Singapore by car?",
+        "a": "One route is the Causeway, which links Woodlands in Singapore to Johor Bahru through the Sultan Iskandar Building on the Malaysian side. Allow extra time for border queues."
+      },
+      {
+        "q": "Can I get a price list for workshops near KSL?",
+        "a": "We don't publish prices. Each workshop sets its own prices, so ask for a quote before any work starts."
       }
     ]
-  }
+  },
+  "_reviewNote": "Review draft (16 Dec 2026). English only. No workshop is approved for near-KSL in routing.json, so this page lists none and avoids wording that suggests a listed workshop. Kept noindex by the DRAFT marker in the intro until approved."
 }

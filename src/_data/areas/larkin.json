@@ -1,18 +1,35 @@
 {
   "_comment": "One file per area. Write this area's own text in every field; never copy another area's text and swap the name. Set status to 'draft' once real text is in, then 'ready' after review. npm run check:unique skips 'placeholder' files.",
   "slug": "larkin",
-  "status": "placeholder",
+  "status": "draft",
   "name": {
     "ms": "Larkin",
     "en": "Larkin"
   },
-  "aliases": [],
-  "_aliasesTodo": "TODO: other names people use for this area (used by check:unique to catch name-swapped copies).",
+  "aliases": [
+    "Larkin Sentral",
+    "Dataran Larkin",
+    "Larkin Perdana",
+    "Larkin Jaya",
+    "Larkin Idaman"
+  ],
   "nearby": [
     "skudai"
   ],
-  "landmarks": [],
-  "_landmarksTodo": "TODO: real, verifiable places drivers know (no shop pins).",
+  "landmarks": [
+    {
+      "ms": "Terminal Larkin Sentral",
+      "en": "Larkin Sentral bus terminal"
+    },
+    {
+      "ms": "Stadium Tan Sri Dato' Haji Hassan Yunos (Stadium Larkin)",
+      "en": "Tan Sri Dato' Haji Hassan Yunos Stadium (Larkin Stadium)"
+    },
+    {
+      "ms": "Jalan Tun Abdul Razak",
+      "en": "Jalan Tun Abdul Razak"
+    }
+  ],
   "services": [
     "tayar",
     "bateri",
@@ -24,61 +41,87 @@
     "towing-kereta"
   ],
   "ms": {
-    "title": "Larkin (DRAFT) | {{ brand }}",
-    "description": "DRAFT – content pending: penerangan meta untuk Larkin.",
-    "h1": "Larkin – DRAFT",
-    "intro": "DRAFT – content pending: perenggan pembuka untuk Larkin.",
+    "title": "Bengkel Kereta Larkin, Dataran Larkin & Larkin Sentral | {{ brand }}",
+    "description": "Perlukan bengkel kereta di Larkin, Dataran Larkin atau Larkin Perdana, Johor Bahru? Lihat bengkel tempatan yang mendapat ulasan baik dan hubungi terus.",
+    "h1": "Bengkel Kereta Larkin, Johor Bahru: Untuk Pemandu di Dataran Larkin dan Larkin Perdana",
+    "intro": "**DRAFT untuk semakan: halaman ini belum diluluskan dan disembunyikan daripada Google.**\n\n**Jawapan ringkas:** Jika anda perlukan bengkel kereta di Larkin, Johor Bahru, halaman ini mencadangkan dua bengkel tempatan yang mendapat ulasan baik. Hubungi mereka terus. {{ brand }} bukan bengkel. Bengkel itu sendiri yang memberi sebut harga kepada anda.",
     "blocks": [
       {
         "id": "local-driving",
-        "heading": "DRAFT – Pemanduan di kawasan ini",
-        "body": "DRAFT – content pending."
+        "heading": "Memandu di Larkin: hab bas dan kawasan bengkel",
+        "body": "Larkin ialah kawasan pinggir bandar di Johor Bahru, berkeluasan kira-kira 12.3 km persegi.\n\n- **Larkin Sentral.** Terminal bas ini dibuka pada 1 Januari 1996. Ia mempunyai kira-kira 50 petak bas dan berkhidmat untuk bas ekspres antara bandar, bas tempatan, serta bas dan teksi rentas sempadan ke Singapura. Terminal ini terletak berhampiran Stadium Larkin dan bersambung dengan Jalan Tun Abdul Razak. Kawasan terminal yang sibuk bermakna banyak kenderaan berhenti dan bergerak semula.\n- **Kawasan perindustrian Larkin.** Banyak bengkel berada di sekitar Jalan Tun Abdul Razak dan Jalan Dataran Larkin. Kedua-dua bengkel di halaman ini berada di Dataran Larkin dan Taman Larkin.\n- **Tempat yang dicari pemandu.** Carian Google turut menyebut Larkin Perdana, Larkin Idaman, Larkin Jaya dan Dataran Larkin.\n- **Kerja jalan raya.** Kerja pengalihan jalan di Jalan Tun Abdul Razak berhampiran pusat bandar JB pernah dilanjutkan sehingga 30 September 2026 kerana kerja RTS Link. Semak keadaan jalan semasa sebelum bertolak."
       },
       {
         "id": "common-issues",
-        "heading": "DRAFT – Masalah kereta yang biasa",
-        "body": "DRAFT – content pending."
+        "heading": "Masalah yang kerap dicari di Larkin",
+        "body": "- **Tayar:** tukar tayar dan tayar bocor, termasuk di Dataran Larkin dan Larkin Perdana. Lihat [kedai tayar di JB](/tayar/).\n- **Servis kereta:** servis berkala. Lihat [servis kereta](/servis/).\n- **Bateri kereta:** kedai bateri kereta. Lihat [bateri kereta](/bateri/).\n- **Aircond kereta:** aircond kereta. Lihat aircond kereta."
       },
       {
-        "id": "getting-help",
-        "heading": "DRAFT – Cara mendapatkan bantuan",
-        "body": "DRAFT – content pending."
+        "id": "workshop-location",
+        "heading": "Lokasi bengkel",
+        "body": "{{ workshop.coverage }}"
       }
     ],
     "faqs": [
       {
-        "q": "DRAFT – soalan lazim 1 (Larkin)",
-        "a": "DRAFT – content pending."
+        "q": "Adakah {{ brand }} mempunyai bengkel di Larkin?",
+        "a": "Tidak. Kami tidak mempunyai bengkel. Halaman ini mencadangkan bengkel tempatan, dan nama bengkel itu dipaparkan di sebelah butang supaya anda tahu siapa yang anda hubungi."
+      },
+      {
+        "q": "Di mana bengkel di Larkin biasanya berada?",
+        "a": "Banyak bengkel di Larkin berada di sekitar Jalan Tun Abdul Razak dan Jalan Dataran Larkin. Tekan butang Arah pada kad bengkel untuk melihat laluan ke bengkel itu."
+      },
+      {
+        "q": "Bolehkah saya ke bengkel di Larkin selepas turun di Larkin Sentral?",
+        "a": "Larkin Sentral bersambung dengan Jalan Tun Abdul Razak, yang berhampiran kawasan bengkel Larkin. Tanya bengkel dahulu sama ada mereka boleh menerima kereta anda pada waktu itu."
+      },
+      {
+        "q": "Adakah kerja jalan di Jalan Tun Abdul Razak masih berjalan?",
+        "a": "Kerja pengalihan jalan berhampiran pusat bandar JB pernah dilanjutkan sehingga 30 September 2026. Kami tidak dapat mengesahkan keadaan semasa, jadi semak sebelum bertolak."
       }
     ]
   },
   "en": {
-    "title": "Larkin (DRAFT) | {{ brand }}",
-    "description": "DRAFT – content pending: meta description for Larkin.",
-    "h1": "Larkin – DRAFT",
-    "intro": "DRAFT – content pending: opening paragraph for Larkin.",
+    "title": "Car Workshop Larkin, Johor Bahru: Dataran Larkin | {{ brand }}",
+    "description": "Need a car workshop in Larkin, Johor Bahru, near Larkin Sentral or Dataran Larkin? See well-reviewed local workshops and contact them directly.",
+    "h1": "Car Workshop Larkin, Johor Bahru: For Drivers Near Larkin Sentral and Dataran Larkin",
+    "intro": "**DRAFT for review: this page is not approved yet and is hidden from Google.**\n\n**Short answer:** If you need a car workshop in Larkin, Johor Bahru, this page suggests two well-reviewed local workshops. You can contact them directly. {{ brand }} isn't a workshop, and the workshop gives you its own quote.",
     "blocks": [
       {
         "id": "local-driving",
-        "heading": "DRAFT – Driving in this area",
-        "body": "DRAFT – content pending."
+        "heading": "Driving in Larkin: a bus hub and a workshop area",
+        "body": "Larkin is a suburb of Johor Bahru, covering about 12.3 square km.\n\n- **Larkin Sentral.** This bus terminal opened on 1 January 1996. It has about 50 bus bays and serves intercity express buses, local buses, and cross-border buses and taxis to Singapore. It is near Larkin Stadium and connected to Jalan Tun Abdul Razak. A busy terminal area means lots of vehicles stopping and starting.\n- **The Larkin industrial area.** Many workshops are around Jalan Tun Abdul Razak and Jalan Dataran Larkin. The two workshops on this page are in Dataran Larkin and Taman Larkin.\n- **Places drivers search for.** Google searches also name Larkin Perdana, Larkin Idaman, Larkin Jaya and Dataran Larkin.\n- **Road works.** A road realignment on Jalan Tun Abdul Razak near the JB city centre was extended to 30 September 2026 for RTS Link works. Check current road conditions before you set off."
       },
       {
         "id": "common-issues",
-        "heading": "DRAFT – Common car problems",
-        "body": "DRAFT – content pending."
+        "heading": "What Larkin drivers often search for",
+        "body": "- **Tyres:** replacements and punctures, including in Dataran Larkin and Larkin Perdana. See [tyre shops in JB](/en/tyres/).\n- **Car servicing:** routine servicing. See [car servicing](/en/car-servicing/).\n- **Car batteries:** car battery shops. See [car battery help](/en/car-battery/).\n- **Car aircon:** car aircon. See car aircon repair."
       },
       {
-        "id": "getting-help",
-        "heading": "DRAFT – How to get help",
-        "body": "DRAFT – content pending."
+        "id": "workshop-location",
+        "heading": "Where the workshops are",
+        "body": "{{ workshop.coverage }}"
       }
     ],
     "faqs": [
       {
-        "q": "DRAFT – question 1 (Larkin)",
-        "a": "DRAFT – content pending."
+        "q": "Does {{ brand }} have a workshop in Larkin?",
+        "a": "No. We don't run a workshop. This page suggests local ones, and each name is shown next to its buttons so you know who you're contacting."
+      },
+      {
+        "q": "Where are the workshops in Larkin usually found?",
+        "a": "Many workshops in Larkin are around Jalan Tun Abdul Razak and Jalan Dataran Larkin. Tap the Directions button on a workshop card to see the route to that workshop."
+      },
+      {
+        "q": "Can I get to a Larkin workshop after getting off at Larkin Sentral?",
+        "a": "Larkin Sentral is connected to Jalan Tun Abdul Razak, which is near the Larkin workshop area. Ask the workshop first whether it can take your car at that time."
+      },
+      {
+        "q": "Are the road works on Jalan Tun Abdul Razak still going on?",
+        "a": "The road realignment near the JB city centre was extended to 30 September 2026. We can't confirm the current situation, so check before you set off."
       }
     ]
-  }
+  },
+  "_sourcesNote": "Sources for this page's local facts are listed in the pull request / review notes (private), not in the repo.",
+  "_reviewNote": "Review draft (16 Dec 2026). Kept noindex by the DRAFT marker in the intro until SCO/Ippei approve; remove that marker line to lift the guard."
 }
