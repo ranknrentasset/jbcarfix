@@ -20,7 +20,7 @@
       {
         "id": "tap-tracking",
         "heading": "Penjejakan klik butang (Google Analytics 4)",
-        "body": "Kami merancang untuk menggunakan Google Analytics 4 (GA4) untuk mengira berapa kali butang Telefon, WhatsApp dan Arah ditekan. Setiap klik merekod halaman, kawasan, perkhidmatan, bengkel, bahasa dan jenis butang. Ia tidak merekod nama atau nombor telefon anda. GA4 menggunakan kuki dan menerima data teknikal seperti alamat IP dan jenis peranti, dan data ini diproses oleh Google. Pada masa ini GA4 belum dihidupkan di laman ini. Kami akan mengemas kini notis ini sebelum ia dihidupkan. [PLACEHOLDER: tetapan GA4, tempoh simpanan data dan tetapan perkongsian data Google.]"
+        "body": "Kami merancang untuk menggunakan Google Analytics 4 (GA4) untuk mengira lawatan halaman dan berapa kali butang Telefon, WhatsApp dan Arah ditekan. Setiap klik merekod halaman, kawasan, perkhidmatan, bengkel, sama ada bengkel itu rakan berbayar, bahasa dan jenis butang. Ia tidak merekod nama atau nombor telefon anda. GA4 menggunakan kuki dan menerima data teknikal seperti alamat IP dan jenis peranti, dan data ini diproses oleh Google. Pada masa ini GA4 belum dihidupkan di laman ini. Kami akan mengemas kini notis ini sebelum ia dihidupkan. [PLACEHOLDER: tetapan GA4, tempoh simpanan data dan tetapan perkongsian data Google.]"
       },
       {
         "id": "browser-storage",
@@ -45,7 +45,7 @@
       {
         "id": "why-we-use-it",
         "heading": "Mengapa kami menggunakan maklumat ini",
-        "body": "Kami menggunakan kiraan klik untuk memahami halaman dan bengkel yang berguna kepada pemandu, dan untuk menambah baik laman ini. Kami tidak menjual data peribadi."
+        "body": "Apabila penjejakan butang dihidupkan, kami akan menggunakan kiraan lawatan halaman dan kiraan klik untuk memahami halaman dan bengkel yang berguna kepada pemandu, dan untuk menambah baik laman ini. Kami tidak menjual data peribadi."
       },
       {
         "id": "your-rights",
@@ -83,7 +83,7 @@
       {
         "id": "tap-tracking",
         "heading": "Button tap tracking (Google Analytics 4)",
-        "body": "We plan to use Google Analytics 4 (GA4) to count how often the Call, WhatsApp and Directions buttons are tapped. Each tap records the page, area, service, workshop, language and button type. It does not record your name or phone number. GA4 uses cookies and receives technical data such as your IP address and device type, and Google processes this data. GA4 is not switched on yet on this site. We will update this notice before it is switched on. [PLACEHOLDER: GA4 settings, data retention and Google data-sharing settings.]"
+        "body": "We plan to use Google Analytics 4 (GA4) to count page visits and how often the Call, WhatsApp and Directions buttons are tapped. Each tap records the page, area, service, workshop, whether that workshop is a paying partner, language and button type. It does not record your name or phone number. GA4 uses cookies and receives technical data such as your IP address and device type, and Google processes this data. GA4 is not switched on yet on this site. We will update this notice before it is switched on. [PLACEHOLDER: GA4 settings, data retention and Google data-sharing settings.]"
       },
       {
         "id": "browser-storage",
@@ -108,7 +108,7 @@
       {
         "id": "why-we-use-it",
         "heading": "Why we use this information",
-        "body": "We use tap counts to understand which pages and workshops are useful to drivers, and to improve this site. We don't sell personal data."
+        "body": "Once button tracking is switched on, we will use page visit and tap counts to understand which pages and workshops are useful to drivers, and to improve this site. We don't sell personal data."
       },
       {
         "id": "your-rights",

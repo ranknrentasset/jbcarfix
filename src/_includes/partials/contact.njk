@@ -42,7 +42,7 @@
     <p class="cta">
       <a class="btn btn-call" href="tel:{{ w.phone }}" data-ev="click_call">{{ icon("phone") }}<span>{{ s.callLabel }} {{ w.phone_display or w.phone }}</span></a>
       {%- if w.phone_label %}
-      <span class="phone-label">({{ w.phone_label }})</span>
+      <span class="phone-label">({{ w.phone_label[entry.lang] or w.phone_label }})</span>
       {%- endif %}
       {%- if w.whatsapp %}
       <a class="btn btn-wa" href="{{ w | waLink(i18n.whatsappText[entry.lang], entry.key, entry.lang, routing) }}" rel="noopener" data-ev="click_whatsapp">{{ icon("wa") }}<span>{{ w.whatsapp_label or s.whatsappLabel }}</span></a>

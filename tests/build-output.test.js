@@ -138,7 +138,9 @@ test("trial cards: name, coverage, hours, call always, WhatsApp only when set, n
       assert.match(c.attrs, /data-ev-tenant-status="trial"/);
     }
   }
-  assert.doesNotMatch(read("en/larkin/index.html"), /company line|phone-label/);
+  // SCO review 16 Dec 2026 (PR #2): 012-720 4616 is the shared Prestige Contitech company line and must be labelled.
+  assert.match(read("en/larkin/index.html"), /phone-label">\(Prestige Contitech company line\)</);
+  assert.match(read("larkin/index.html"), /phone-label">\(Talian syarikat Prestige Contitech\)</);
 });
 
 const INTRO = {

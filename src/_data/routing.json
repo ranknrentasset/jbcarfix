@@ -1007,6 +1007,7 @@
       },
       "phone": "+60127204616",
       "phone_display": "012-720 4616",
+      "phone_label": {"en": "Prestige Contitech company line", "ms": "Talian syarikat Prestige Contitech"},
       "tenant_status": "trial",
       "hours": {
         "en": [
