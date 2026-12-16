@@ -1,20 +1,38 @@
 {
   "_comment": "One file per area. Write this area's own text in every field; never copy another area's text and swap the name. Set status to 'draft' once real text is in, then 'ready' after review. npm run check:unique skips 'placeholder' files.",
   "slug": "skudai",
-  "status": "placeholder",
+  "status": "draft",
   "name": {
     "ms": "Skudai",
     "en": "Skudai"
   },
-  "aliases": [],
-  "_aliasesTodo": "TODO: other names people use for this area (used by check:unique to catch name-swapped copies).",
+  "aliases": [
+    "Taman Universiti",
+    "Skudai Kiri",
+    "Sri Skudai",
+    "Mutiara Rini",
+    "Tun Aminah",
+    "Skudai Baru"
+  ],
   "nearby": [
     "bukit-indah",
     "kulai",
     "larkin"
   ],
-  "landmarks": [],
-  "_landmarksTodo": "TODO: real, verifiable places drivers know (no shop pins).",
+  "landmarks": [
+    {
+      "ms": "Universiti Teknologi Malaysia (UTM)",
+      "en": "Universiti Teknologi Malaysia (UTM)"
+    },
+    {
+      "ms": "Terminal Tun Aminah (TUTA)",
+      "en": "Terminal Tun Aminah (TUTA)"
+    },
+    {
+      "ms": "Jalan Skudai (FT001)",
+      "en": "Jalan Skudai (FT001)"
+    }
+  ],
   "services": [
     "tayar",
     "bateri",
@@ -26,61 +44,87 @@
     "towing-kereta"
   ],
   "ms": {
-    "title": "Skudai (DRAFT) | {{ brand }}",
-    "description": "DRAFT – content pending: penerangan meta untuk Skudai.",
-    "h1": "Skudai – DRAFT",
-    "intro": "DRAFT – content pending: perenggan pembuka untuk Skudai.",
+    "title": "Bengkel Kereta Skudai, Taman Universiti & Mutiara Rini | {{ brand }}",
+    "description": "Cari bengkel kereta di Skudai, Taman Universiti, Skudai Kiri atau Sri Skudai? Lihat bengkel tempatan yang mendapat ulasan baik dan hubungi terus.",
+    "h1": "Bengkel Kereta Skudai: Untuk Pemandu di Taman Universiti, Skudai Kiri dan Sri Skudai",
+    "intro": "**DRAFT untuk semakan: halaman ini belum diluluskan dan disembunyikan daripada Google.**\n\n**Jawapan ringkas:** Jika anda perlukan bengkel kereta di Skudai, halaman ini mencadangkan dua bengkel tempatan yang mendapat ulasan baik. Anda boleh menghubungi mereka terus. {{ brand }} bukan bengkel, dan bengkel itu sendiri yang memberi sebut harga.",
     "blocks": [
       {
         "id": "local-driving",
-        "heading": "DRAFT – Pemanduan di kawasan ini",
-        "body": "DRAFT – content pending."
+        "heading": "Memandu di Skudai: pekan universiti dan trafik pagi ke JB",
+        "body": "Skudai ialah pekan di Iskandar Puteri, kira-kira 13 km ke arah barat laut dari pusat bandar Johor Bahru. Universiti Teknologi Malaysia (UTM) terletak di sini.\n\n- **Lorong kontra di Jalan Skudai.** Pada Ogos 2026, The Star melaporkan satu lorong kontra di FT001 Jalan Skudai sedang diuji pada waktu puncak pagi hari bekerja. Lorong itu sepanjang kira-kira 6 km, dari Gateway Majlis Bandaraya Johor Bahru ke Bandar Baru Uda, dan beroperasi dari 5.30 pagi hingga 9 pagi, Isnin hingga Jumaat. Buat masa ini ia hanya untuk kereta dan van. Ikut papan tanda dan arah trafik apabila melalui laluan ini.\n- **Taman Universiti.** Kawasan kejiranan ini terletak di antara Skudai dan Pulai, dan UTM hanya kira-kira 5 minit perjalanan dengan kereta dari sini.\n- **Terminal Tun Aminah.** Terminal ini ialah salah satu hab bas utama di Johor Bahru.\n- **Kawasan yang dicari pemandu.** Carian Google turut menyebut Skudai Kiri, Sri Skudai dan Taman Universiti."
       },
       {
         "id": "common-issues",
-        "heading": "DRAFT – Masalah kereta yang biasa",
-        "body": "DRAFT – content pending."
+        "heading": "Masalah yang kerap dicari di Skudai",
+        "body": "- **Tayar:** tukar tayar, termasuk tayar terpakai (\"kedai tayar second skudai\"). Lihat [kedai tayar di JB](/tayar/).\n- **Aircond kereta:** servis aircond. Lihat aircond kereta.\n- **Bateri kereta:** bateri lemah atau kereta tidak boleh dihidupkan. Lihat [bateri kereta](/bateri/).\n- **Servis kereta:** servis berkala. Lihat [servis kereta](/servis/)."
       },
       {
-        "id": "getting-help",
-        "heading": "DRAFT – Cara mendapatkan bantuan",
-        "body": "DRAFT – content pending."
+        "id": "workshop-location",
+        "heading": "Lokasi bengkel",
+        "body": "{{ workshop.coverage }}"
       }
     ],
     "faqs": [
       {
-        "q": "DRAFT – soalan lazim 1 (Skudai)",
-        "a": "DRAFT – content pending."
+        "q": "Adakah {{ brand }} mempunyai bengkel di Skudai?",
+        "a": "Tidak. Kami tidak mempunyai bengkel. Halaman ini mencadangkan bengkel tempatan, dan nama bengkel itu dipaparkan di sebelah butang supaya anda tahu siapa yang anda hubungi."
+      },
+      {
+        "q": "Bolehkah saya membeli tayar terpakai di Skudai?",
+        "a": "Carian seperti \"kedai tayar second skudai\" menunjukkan ada pemandu yang mencari tayar terpakai di sini. Tanya kedai tayar tentang keadaan tayar, tarikh pembuatan dan jaminan sebelum membeli."
+      },
+      {
+        "q": "Bilakah lorong kontra di Jalan Skudai beroperasi?",
+        "a": "Menurut The Star (Ogos 2026), lorong kontra itu beroperasi dari 5.30 pagi hingga 9 pagi, Isnin hingga Jumaat, dan ketika itu hanya untuk kereta dan van. Ia masih dalam tempoh percubaan, jadi ikut papan tanda di jalan."
+      },
+      {
+        "q": "Adakah halaman ini meliputi Taman Universiti dan Tun Aminah?",
+        "a": "Ya. Halaman ini untuk pemandu di Skudai dan kawasan sekitarnya, termasuk Taman Universiti dan Tun Aminah. Butang Arah pada kad bengkel menunjukkan laluan ke bengkel."
       }
     ]
   },
   "en": {
-    "title": "Skudai (DRAFT) | {{ brand }}",
-    "description": "DRAFT – content pending: meta description for Skudai.",
-    "h1": "Skudai – DRAFT",
-    "intro": "DRAFT – content pending: opening paragraph for Skudai.",
+    "title": "Car Workshop Skudai, Taman Universiti & Mutiara Rini | {{ brand }}",
+    "description": "Looking for a car workshop in Skudai, Taman Universiti or Mutiara Rini? See well-reviewed local workshops in the Skudai area and contact them directly.",
+    "h1": "Car Workshop Skudai: For Drivers in Taman Universiti, Mutiara Rini and Nearby",
+    "intro": "**DRAFT for review: this page is not approved yet and is hidden from Google.**\n\n**Short answer:** If you need a car workshop in Skudai, this page suggests two well-reviewed local workshops. You can contact them directly. {{ brand }} isn't a workshop, and the workshop gives you its own quote.",
     "blocks": [
       {
         "id": "local-driving",
-        "heading": "DRAFT – Driving in this area",
-        "body": "DRAFT – content pending."
+        "heading": "Driving in Skudai: a university town and the morning run into JB",
+        "body": "Skudai is a town in Iskandar Puteri, about 13 km north-west of Johor Bahru's city centre. Universiti Teknologi Malaysia (UTM) is here.\n\n- **The contra lane on Jalan Skudai.** In August 2026, The Star reported a contra lane on trial on FT001 Jalan Skudai during weekday morning peak hours. It runs for about 6 km, from the Johor Bahru City Council Gateway to Bandar Baru Uda, from 5.30 am to 9 am, Monday to Friday. For now it is only for cars and vans. Follow the road signs and traffic directions when you use this stretch.\n- **Taman Universiti.** This neighbourhood lies between Skudai and Pulai, and UTM is about a 5-minute drive away.\n- **Terminal Tun Aminah.** This terminal is one of the main bus hubs in Johor Bahru.\n- **Places drivers search for.** Google searches also name Skudai Kiri, Sri Skudai and Taman Universiti."
       },
       {
         "id": "common-issues",
-        "heading": "DRAFT – Common car problems",
-        "body": "DRAFT – content pending."
+        "heading": "What Skudai drivers often search for",
+        "body": "- **Tyres:** replacements, including used tyres. See [tyre shops in JB](/en/tyres/).\n- **Car aircon:** aircon servicing. See car aircon repair.\n- **Car batteries:** a weak battery or a car that won't start. See [car battery help](/en/car-battery/).\n- **Car servicing:** routine servicing. See [car servicing](/en/car-servicing/)."
       },
       {
-        "id": "getting-help",
-        "heading": "DRAFT – How to get help",
-        "body": "DRAFT – content pending."
+        "id": "workshop-location",
+        "heading": "Where the workshops are",
+        "body": "{{ workshop.coverage }}"
       }
     ],
     "faqs": [
       {
-        "q": "DRAFT – question 1 (Skudai)",
-        "a": "DRAFT – content pending."
+        "q": "Does {{ brand }} have a workshop in Skudai?",
+        "a": "No. We don't run a workshop. This page suggests local ones, and each name is shown next to its buttons so you know who you're contacting."
+      },
+      {
+        "q": "Can I buy used tyres in Skudai?",
+        "a": "Some drivers search for used tyres in Skudai. Ask the tyre shop about the condition, age and warranty of a used tyre before you buy."
+      },
+      {
+        "q": "When does the contra lane on Jalan Skudai operate?",
+        "a": "According to The Star (August 2026), it runs from 5.30 am to 9 am, Monday to Friday, and is only for cars and vans for now. It is still a trial, so follow the road signs."
+      },
+      {
+        "q": "Does this page cover Taman Universiti and Tun Aminah?",
+        "a": "Yes. This page is for drivers in Skudai and nearby, including Taman Universiti and Tun Aminah. The Directions button on a workshop card shows the route to the workshop."
       }
     ]
-  }
+  },
+  "_sourcesNote": "Sources for this page's local facts are listed in the pull request / review notes (private), not in the repo.",
+  "_reviewNote": "Review draft (16 Dec 2026). Kept noindex by the DRAFT marker in the intro until SCO/Ippei approve; remove that marker line to lift the guard."
 }

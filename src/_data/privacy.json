@@ -1,50 +1,131 @@
 {
-  "_comment": "Privacy notice text. Placeholder until the real policy text is written and approved. The page stays noindex while status is 'placeholder'.",
+  "_comment": "Privacy notice DRAFT. Needs Muhammad's approval (legal page). Status stays 'placeholder' so the page is noindex and out of the sitemap. Fill [PLACEHOLDER] fields before publishing.",
   "status": "placeholder",
   "ms": {
-    "title": "Notis privasi (DRAFT) | {{ brand }}",
-    "description": "",
-    "h1": "Notis privasi – DRAFT",
-    "intro": "DRAFT – content pending: notis privasi akan ditambah di sini.",
+    "title": "Notis Privasi | {{ brand }}",
+    "description": "Notis privasi {{ brand }}: maklumat yang dikumpul, penjejakan klik butang dan hak anda di bawah PDPA Malaysia.",
+    "h1": "Notis Privasi",
+    "intro": "**Draf – perlu kelulusan Muhammad.** Notis ini menerangkan maklumat yang dikendalikan oleh {{ brand }}, sebuah panduan bebas bengkel kereta di Johor Bahru. Pengendali laman ini: [PLACEHOLDER: nama pengendali]. Kemas kini terakhir: [PLACEHOLDER: tarikh].",
     "blocks": [
       {
-        "id": "what-we-collect",
-        "heading": "DRAFT – Maklumat yang kami kumpul",
-        "body": "DRAFT – content pending."
+        "id": "who-we-are",
+        "heading": "Siapa kami",
+        "body": "{{ brand }} ialah panduan bebas kepada bengkel kereta tempatan di Johor Bahru. Kami bukan bengkel. Butang telefon dan WhatsApp di laman ini terus ke bengkel yang disenaraikan. Pengendali data: [PLACEHOLDER: nama pengendali dan alamat surat-menyurat]."
       },
       {
-        "id": "how-we-use-it",
-        "heading": "DRAFT – Cara maklumat digunakan",
-        "body": "DRAFT – content pending."
+        "id": "what-we-collect",
+        "heading": "Maklumat yang kami kumpul",
+        "body": "Anda boleh melayari laman ini tanpa memberi nama atau nombor telefon anda. Kami tidak meminta anda mendaftar akaun. Seperti kebanyakan laman web, pelayan hos mungkin merekod data teknikal seperti alamat IP, jenis pelayar dan halaman yang diminta. [PLACEHOLDER: sahkan penyedia hos dan tempoh simpanan log.]"
+      },
+      {
+        "id": "tap-tracking",
+        "heading": "Penjejakan klik butang (Google Analytics 4)",
+        "body": "Kami merancang untuk menggunakan Google Analytics 4 (GA4) untuk mengira berapa kali butang Telefon, WhatsApp dan Arah ditekan. Setiap klik merekod halaman, kawasan, perkhidmatan, bengkel, bahasa dan jenis butang. Ia tidak merekod nama atau nombor telefon anda. GA4 menggunakan kuki dan menerima data teknikal seperti alamat IP dan jenis peranti, dan data ini diproses oleh Google. Pada masa ini GA4 belum dihidupkan di laman ini. Kami akan mengemas kini notis ini sebelum ia dihidupkan. [PLACEHOLDER: tetapan GA4, tempoh simpanan data dan tetapan perkongsian data Google.]"
+      },
+      {
+        "id": "browser-storage",
+        "heading": "Storan dalam pelayar anda",
+        "body": "Jika anda tiba di laman ini melalui pautan yang mempunyai tag kempen (tag UTM), pelayar anda menyimpan tag itu selama sehingga 90 hari. Tag ini menunjukkan dari mana anda datang. Ia tidak mengandungi nama anda."
+      },
+      {
+        "id": "leaving-our-site",
+        "heading": "Apabila anda meninggalkan laman kami",
+        "body": "Apabila anda menekan butang Telefon, WhatsApp atau Arah, anda berhubung terus dengan bengkel, atau membuka Google Maps atau WhatsApp. Panggilan dan mesej anda terus ke bengkel itu, bukan kepada kami. WhatsApp, Google Maps dan bengkel mempunyai dasar privasi mereka sendiri. Butang WhatsApp membuka mesej yang telah ditaip: \"Hai, saya jumpa anda di {{ brand }}.\" Anda boleh mengubah atau memadamnya sebelum menghantar."
+      },
+      {
+        "id": "enquiry-form",
+        "heading": "Borang pertanyaan",
+        "body": "Borang pertanyaan tidak digunakan pada masa ini. Kami tidak mengumpul nama atau nombor telefon melalui borang. Jika borang dihidupkan kemudian untuk bengkel yang menyertai, notis ini akan dikemas kini sebelum itu."
+      },
+      {
+        "id": "map",
+        "heading": "Peta",
+        "body": "Peta hanya dimuatkan selepas anda menekan \"Tunjuk peta\". Peta menggunakan jubin peta daripada OpenStreetMap, jadi pelayar anda meminta imej daripada pelayan OpenStreetMap."
+      },
+      {
+        "id": "why-we-use-it",
+        "heading": "Mengapa kami menggunakan maklumat ini",
+        "body": "Kami menggunakan kiraan klik untuk memahami halaman dan bengkel yang berguna kepada pemandu, dan untuk menambah baik laman ini. Kami tidak menjual data peribadi."
+      },
+      {
+        "id": "your-rights",
+        "heading": "Hak anda di bawah PDPA",
+        "body": "Di bawah Akta Perlindungan Data Peribadi 2010 (PDPA) Malaysia, anda boleh meminta untuk mengakses atau membetulkan data peribadi anda, dan anda boleh menarik balik persetujuan atau mengehadkan pemprosesan data anda, tertakluk kepada syarat dalam Akta. Untuk membuat permintaan, hubungi kami melalui butiran di bawah."
       },
       {
         "id": "contact",
-        "heading": "DRAFT – Hubungi kami",
-        "body": "DRAFT – content pending."
+        "heading": "Hubungi kami",
+        "body": "Untuk soalan tentang privasi atau permintaan data peribadi, hubungi: [PLACEHOLDER: nama, e-mel atau alamat hubungan privasi]."
+      },
+      {
+        "id": "changes",
+        "heading": "Perubahan kepada notis ini",
+        "body": "Kami akan mengemas kini notis ini jika cara laman ini berfungsi berubah, contohnya apabila GA4 atau borang pertanyaan dihidupkan."
       }
     ]
   },
   "en": {
-    "title": "Privacy notice (DRAFT) | {{ brand }}",
-    "description": "",
-    "h1": "Privacy notice – DRAFT",
-    "intro": "DRAFT – content pending: the privacy notice will be added here.",
+    "title": "Privacy Notice | {{ brand }}",
+    "description": "Privacy notice for {{ brand }}: what information is handled, button tap tracking, and your rights under Malaysia's PDPA.",
+    "h1": "Privacy Notice",
+    "intro": "**Draft – needs Muhammad's approval.** This notice explains the information handled by {{ brand }}, an independent guide to car workshops in Johor Bahru. Operator of this site: [PLACEHOLDER: operator name]. Last updated: [PLACEHOLDER: date].",
     "blocks": [
       {
-        "id": "what-we-collect",
-        "heading": "DRAFT – What we collect",
-        "body": "DRAFT – content pending."
+        "id": "who-we-are",
+        "heading": "Who we are",
+        "body": "{{ brand }} is an independent guide to local car workshops in Johor Bahru. We are not a workshop. The Call and WhatsApp buttons on this site go straight to the listed workshop. Data controller: [PLACEHOLDER: operator name and mailing address]."
       },
       {
-        "id": "how-we-use-it",
-        "heading": "DRAFT – How it is used",
-        "body": "DRAFT – content pending."
+        "id": "what-we-collect",
+        "heading": "Information we collect",
+        "body": "You can browse this site without giving your name or phone number. We don't ask you to create an account. Like most websites, the hosting server may log technical data such as your IP address, browser type and the pages requested. [PLACEHOLDER: confirm the hosting provider and how long logs are kept.]"
+      },
+      {
+        "id": "tap-tracking",
+        "heading": "Button tap tracking (Google Analytics 4)",
+        "body": "We plan to use Google Analytics 4 (GA4) to count how often the Call, WhatsApp and Directions buttons are tapped. Each tap records the page, area, service, workshop, language and button type. It does not record your name or phone number. GA4 uses cookies and receives technical data such as your IP address and device type, and Google processes this data. GA4 is not switched on yet on this site. We will update this notice before it is switched on. [PLACEHOLDER: GA4 settings, data retention and Google data-sharing settings.]"
+      },
+      {
+        "id": "browser-storage",
+        "heading": "Storage in your browser",
+        "body": "If you arrive through a link with campaign tags (UTM tags), your browser stores those tags for up to 90 days. These tags show where you came from. They don't contain your name."
+      },
+      {
+        "id": "leaving-our-site",
+        "heading": "When you leave our site",
+        "body": "When you tap Call, WhatsApp or Directions, you contact the workshop directly, or open Google Maps or WhatsApp. Your calls and messages go to that workshop, not to us. WhatsApp, Google Maps and the workshop have their own privacy policies. The WhatsApp button opens a message that is already typed: \"Hi, I found you on {{ brand }}.\" You can edit or delete it before sending."
+      },
+      {
+        "id": "enquiry-form",
+        "heading": "Enquiry form",
+        "body": "The enquiry form is not in use at the moment. We don't collect names or phone numbers through a form. If a form is switched on later for a workshop that joins, this notice will be updated before that happens."
+      },
+      {
+        "id": "map",
+        "heading": "Map",
+        "body": "The map only loads after you tap \"Show map\". It uses map tiles from OpenStreetMap, so your browser requests images from OpenStreetMap's servers."
+      },
+      {
+        "id": "why-we-use-it",
+        "heading": "Why we use this information",
+        "body": "We use tap counts to understand which pages and workshops are useful to drivers, and to improve this site. We don't sell personal data."
+      },
+      {
+        "id": "your-rights",
+        "heading": "Your rights under the PDPA",
+        "body": "Under Malaysia's Personal Data Protection Act 2010 (PDPA), you can ask to access or correct your personal data, and you can withdraw consent or limit how your data is processed, subject to the conditions in the Act. To make a request, contact us using the details below."
       },
       {
         "id": "contact",
-        "heading": "DRAFT – Contact us",
-        "body": "DRAFT – content pending."
+        "heading": "Contact us",
+        "body": "For privacy questions or personal data requests, contact: [PLACEHOLDER: privacy contact name, email or address]."
+      },
+      {
+        "id": "changes",
+        "heading": "Changes to this notice",
+        "body": "We will update this notice if the way this site works changes, for example when GA4 or the enquiry form is switched on."
       }
     ]
-  }
+  },
+  "_approval": "Needs Muhammad's approval"
 }

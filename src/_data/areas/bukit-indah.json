@@ -1,19 +1,34 @@
 {
   "_comment": "One file per area. Write this area's own text in every field; never copy another area's text and swap the name. Set status to 'draft' once real text is in, then 'ready' after review. npm run check:unique skips 'placeholder' files.",
   "slug": "bukit-indah",
-  "status": "placeholder",
+  "status": "draft",
   "name": {
     "ms": "Bukit Indah",
     "en": "Bukit Indah"
   },
-  "aliases": [],
-  "_aliasesTodo": "TODO: other names people use for this area (used by check:unique to catch name-swapped copies).",
+  "aliases": [
+    "Taman Bukit Indah",
+    "AEON Bukit Indah",
+    "Aeon Bukit Indah"
+  ],
   "nearby": [
     "gelang-patah",
     "skudai"
   ],
-  "landmarks": [],
-  "_landmarksTodo": "TODO: real, verifiable places drivers know (no shop pins).",
+  "landmarks": [
+    {
+      "ms": "AEON Mall Bukit Indah",
+      "en": "AEON Mall Bukit Indah"
+    },
+    {
+      "ms": "Taman Rekreasi Bukit Indah",
+      "en": "Bukit Indah Recreational Park"
+    },
+    {
+      "ms": "Persimpangan Bukit Indah di Lebuhraya Linkedua",
+      "en": "Bukit Indah interchange on the Second Link Expressway"
+    }
+  ],
   "services": [
     "tayar",
     "bateri",
@@ -25,61 +40,87 @@
     "towing-kereta"
   ],
   "ms": {
-    "title": "Bukit Indah (DRAFT) | {{ brand }}",
-    "description": "DRAFT – content pending: penerangan meta untuk Bukit Indah.",
-    "h1": "Bukit Indah – DRAFT",
-    "intro": "DRAFT – content pending: perenggan pembuka untuk Bukit Indah.",
+    "title": "Bengkel Kereta Bukit Indah, Dekat AEON | {{ brand }}",
+    "description": "Cari bengkel kereta di Bukit Indah atau Taman Bukit Indah, dekat AEON? Lihat bengkel tempatan yang mendapat ulasan baik dan hubungi mereka terus.",
+    "h1": "Bengkel Kereta Bukit Indah: Untuk Pemandu di Taman Bukit Indah dan Sekitar AEON",
+    "intro": "**DRAFT untuk semakan: halaman ini belum diluluskan dan disembunyikan daripada Google.**\n\n**Jawapan ringkas:** Jika anda perlukan bengkel kereta di Bukit Indah, halaman ini mencadangkan dua bengkel tempatan yang mendapat ulasan baik. Hubungi mereka terus melalui telefon. {{ brand }} bukan bengkel. Setiap bengkel memberi sebut harganya sendiri.",
     "blocks": [
       {
         "id": "local-driving",
-        "heading": "DRAFT – Pemanduan di kawasan ini",
-        "body": "DRAFT – content pending."
+        "heading": "Memandu di Bukit Indah: pusat membeli-belah dan laluan dari sempadan",
+        "body": "Bukit Indah ialah kawasan perumahan di Iskandar Puteri, dengan lebih 60,000 penduduk dan lebih 10,000 rumah. Ia menjadi pusat komersial Johor barat.\n\n- **Ramai pengunjung dari Singapura dan kawasan sekitar.** Bukit Indah menarik ramai pengunjung dari Singapura dan dari kawasan jiran seperti Horizon Hills, Medini, Taman Sutera, Tampoi Utama, Eco Botanic dan Forest City. Jalan dan tempat letak kereta yang sibuk bermakna banyak perjalanan pendek dengan kerap berhenti.\n- **AEON Mall Bukit Indah.** Pusat membeli-belah ini berada di Jalan Indah 15/2. Carian seperti \"car workshop near aeon bukit indah\" menunjukkan pemandu menggunakan AEON sebagai tanda arah.\n- **Dari sempadan.** Persimpangan Bukit Indah terletak di Lebuhraya Linkedua. Sejak Lebuhraya Pesisir Nusajaya dan persimpangannya dibuka pada 2025, Bukit Indah boleh dicapai dalam 15 hingga 20 minit dari pusat pemeriksaan Tambak atau Second Link dengan kereta atau teksi.\n- **Taman.** Taman Rekreasi Bukit Indah ialah taman seluas 20 ekar di tengah Bukit Indah."
       },
       {
         "id": "common-issues",
-        "heading": "DRAFT – Masalah kereta yang biasa",
-        "body": "DRAFT – content pending."
+        "heading": "Masalah yang kerap dicari di Bukit Indah",
+        "body": "- **Tayar:** tukar tayar, tayar bocor dan alignment. Lihat [kedai tayar di JB](/tayar/).\n- **Servis kereta:** servis berkala. Lihat [servis kereta](/servis/).\n- **Bateri kereta:** kereta tidak boleh dihidupkan di tempat letak kereta. Lihat [bateri kereta](/bateri/).\n- **Aircond kereta:** pembaikan aircond. Lihat aircond kereta.\n- **Towing:** lihat [towing kereta](/towing-kereta/)."
       },
       {
-        "id": "getting-help",
-        "heading": "DRAFT – Cara mendapatkan bantuan",
-        "body": "DRAFT – content pending."
+        "id": "workshop-location",
+        "heading": "Lokasi bengkel",
+        "body": "{{ workshop.coverage }}"
       }
     ],
     "faqs": [
       {
-        "q": "DRAFT – soalan lazim 1 (Bukit Indah)",
-        "a": "DRAFT – content pending."
+        "q": "Adakah {{ brand }} mempunyai bengkel di Bukit Indah?",
+        "a": "Tidak. Kami tidak mempunyai bengkel. Halaman ini mencadangkan bengkel tempatan, dan nama bengkel itu dipaparkan di sebelah butang supaya anda tahu siapa yang anda hubungi."
+      },
+      {
+        "q": "Adakah bengkel di halaman ini dekat dengan AEON Bukit Indah?",
+        "a": "Kedua-dua bengkel berada di Taman Bukit Indah. Tekan butang Arah pada kad bengkel untuk melihat laluan dari lokasi anda."
+      },
+      {
+        "q": "Saya datang dari Singapura. Berapa lama perjalanan ke Bukit Indah?",
+        "a": "Menurut Wikipedia, Bukit Indah boleh dicapai dalam 15 hingga 20 minit dari pusat pemeriksaan Tambak atau Second Link dengan kereta atau teksi. Masa sebenar bergantung pada trafik dan pemeriksaan imigresen."
+      },
+      {
+        "q": "Bolehkah saya WhatsApp bengkel di Bukit Indah?",
+        "a": "Kad bengkel menunjukkan butang WhatsApp hanya jika bengkel itu menyiarkan nombor WhatsApp. Jika tiada, gunakan butang telefon."
       }
     ]
   },
   "en": {
-    "title": "Bukit Indah (DRAFT) | {{ brand }}",
-    "description": "DRAFT – content pending: meta description for Bukit Indah.",
-    "h1": "Bukit Indah – DRAFT",
-    "intro": "DRAFT – content pending: opening paragraph for Bukit Indah.",
+    "title": "Car Workshop Bukit Indah, Near AEON Bukit Indah | {{ brand }}",
+    "description": "Need a car workshop in Bukit Indah or near AEON Bukit Indah? See well-reviewed local workshops in Taman Bukit Indah and contact them directly.",
+    "h1": "Car Workshop Bukit Indah: For Drivers Near AEON and Around Taman Bukit Indah",
+    "intro": "**DRAFT for review: this page is not approved yet and is hidden from Google.**\n\n**Short answer:** If you need a car workshop in Bukit Indah, this page suggests two well-reviewed local workshops. You can call them directly. {{ brand }} isn't a workshop. Each workshop gives you its own quote.",
     "blocks": [
       {
         "id": "local-driving",
-        "heading": "DRAFT – Driving in this area",
-        "body": "DRAFT – content pending."
+        "heading": "Driving in Bukit Indah: shopping crowds and roads from the border",
+        "body": "Bukit Indah is a township in Iskandar Puteri, with over 60,000 residents and over 10,000 houses. It is the centre of the western Johor shopping district.\n\n- **Visitors from Singapore and nearby towns.** Bukit Indah draws large crowds from Singapore and from nearby places such as Horizon Hills, Medini, Taman Sutera, Tampoi Utama, Eco Botanic and Forest City. Busy roads and car parks mean lots of short trips with frequent stops.\n- **AEON Mall Bukit Indah.** The mall is on Jalan Indah 15/2. Searches like \"car workshop near aeon bukit indah\" show that drivers use AEON as a landmark.\n- **From the checkpoints.** The Bukit Indah interchange is on the Second Link Expressway. Since the Nusajaya Coastal Highway and its interchange opened in 2025, Bukit Indah can be reached in 15 to 20 minutes from the Causeway or Second Link checkpoint by car or taxi.\n- **Parks.** Bukit Indah Recreational Park is a 20-acre town park in the heart of Bukit Indah."
       },
       {
         "id": "common-issues",
-        "heading": "DRAFT – Common car problems",
-        "body": "DRAFT – content pending."
+        "heading": "What Bukit Indah drivers often search for",
+        "body": "- **Tyres:** replacements, punctures and alignment. See [tyre shops in JB](/en/tyres/).\n- **Car servicing:** routine servicing. See [car servicing](/en/car-servicing/).\n- **Car batteries:** a car that won't start in a car park. See [car battery help](/en/car-battery/).\n- **Car aircon:** aircon repair. See car aircon repair.\n- **Towing:** see [car towing](/en/car-towing/)."
       },
       {
-        "id": "getting-help",
-        "heading": "DRAFT – How to get help",
-        "body": "DRAFT – content pending."
+        "id": "workshop-location",
+        "heading": "Where the workshops are",
+        "body": "{{ workshop.coverage }}"
       }
     ],
     "faqs": [
       {
-        "q": "DRAFT – question 1 (Bukit Indah)",
-        "a": "DRAFT – content pending."
+        "q": "Does {{ brand }} have a workshop in Bukit Indah?",
+        "a": "No. We don't run a workshop. This page suggests local ones, and each name is shown next to its buttons so you know who you're contacting."
+      },
+      {
+        "q": "Are the workshops on this page near AEON Bukit Indah?",
+        "a": "Both workshops are in Taman Bukit Indah. Tap the Directions button on a workshop card to see the route from where you are."
+      },
+      {
+        "q": "I'm driving from Singapore. How long does it take to reach Bukit Indah?",
+        "a": "Wikipedia says Bukit Indah can be reached in 15 to 20 minutes from the Causeway or Second Link checkpoint by car or taxi. The real time depends on traffic and immigration queues."
+      },
+      {
+        "q": "Can I WhatsApp a workshop in Bukit Indah?",
+        "a": "A workshop card shows a WhatsApp button only if that workshop publishes a WhatsApp number. If there isn't one, use the Call button."
       }
     ]
-  }
+  },
+  "_sourcesNote": "Sources for this page's local facts are listed in the pull request / review notes (private), not in the repo.",
+  "_reviewNote": "Review draft (16 Dec 2026). Kept noindex by the DRAFT marker in the intro until SCO/Ippei approve; remove that marker line to lift the guard."
 }
